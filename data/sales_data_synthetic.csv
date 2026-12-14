@@ -1,0 +1,13 @@
+Order_ID,Order_Date,Region,Sales_Channel,Category,Product,Quantity,Unit_Price,Discount_Pct,Revenue,Cost,Profit
+ORD-0001,2025-01-02,North,Online,Electronics,Wireless Mouse,3,800,0.05,2280,1500,780
+ORD-0002,2025-01-15,South,Retail Store,Home & Kitchen,Water Bottle,5,450,0.10,2025,1300,725
+ORD-0003,2025-02-03,West,Online,Electronics,Monitor,2,12000,0.05,22800,17000,5800
+ORD-0004,2025-02-19,East,Partner,Clothing,T-Shirt,4,600,0.00,2400,1200,1200
+ORD-0005,2025-03-07,North,Retail Store,Furniture,Office Chair,1,6500,0.10,5850,4300,1550
+ORD-0006,2025-03-22,South,Online,Electronics,Keyboard,3,1500,0.05,4275,2700,1575
+ORD-0007,2025-04-11,West,Retail Store,Home & Kitchen,Coffee Maker,2,3200,0.00,6400,4200,2200
+ORD-0008,2025-04-26,East,Online,Clothing,Hoodie,2,1800,0.15,3060,1900,1160
+ORD-0009,2025-05-09,North,Partner,Furniture,Desk,1,9000,0.05,8550,6500,2050
+ORD-0010,2025-05-24,South,Online,Electronics,Monitor,1,12000,0.10,10800,8500,2300
+ORD-0011,2025-06-05,West,Partner,Clothing,Sneakers,2,3500,0.05,6650,4300,2350
+ORD-0012,2025-06-18,East,Retail Store,Home & Kitchen,Blender,3,2200,0.00,6600,4200,2400
