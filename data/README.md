@@ -1,0 +1,1 @@
+This repository currently contains a compact synthetic sample dataset for demonstrating the workflow. It is not official Future Interns data. Replace this CSV with the official task dataset before interpreting results or submitting the final task.
