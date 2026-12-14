@@ -1,28 +1,28 @@
 # Task 1 — Business Sales Performance Analytics
-## Practice analysis report (synthetic data only)
+## Practice analysis report (12-row synthetic sample)
 
-**Important:** Every result below is calculated from a synthetic practice dataset generated for learning. These are not Future Interns client/company results. Replace the dataset with official task data before final submission.
+**Important:** This report uses only the 12-row synthetic sample stored in `data/sales_data_synthetic.csv`. The data was created for learning and is not supplied by Future Interns or a real company. Do not present these figures as client results. Replace the sample with the official task dataset before final submission and rerun `analyze_sales.py`.
 
 ## Dataset overview
-- Rows: 1,200
+- Rows: 12
 - Columns: 12
-- Date range: 2025-01-02 to 2025-12-31
-- Regions: 5
+- Date range: 2025-01-02 to 2025-06-18
+- Regions: 4
 - Product categories: 4
 
 ## KPI snapshot
-- Total revenue: ₹20,919,941.12
-- Total profit: ₹6,090,315.84
-- Orders: 1,200
-- Units sold: 7,540
-- Average order value: ₹17,433.28
-- Profit margin: 29.1%
+- Total revenue: ₹81,690.00
+- Total profit: ₹24,090.00
+- Orders: 12
+- Units sold: 29
+- Average order value: ₹6,807.50
+- Profit margin: 29.49%
 
-## Key observations from practice data
-- Highest-revenue category: **Electronics** (₹9,404,699.31).
-- Highest-revenue product: **Monitor** (₹7,080,005.68).
-- Highest-revenue region: **North** (₹4,943,819.72).
-- Highest-revenue month: **2025-12** (₹2,283,363.47).
+## Key observations from the sample
+- Highest-revenue category: **Electronics** (₹40,155.00).
+- Highest-revenue product: **Monitor** (₹33,600.00).
+- Highest-revenue region: **West** (₹35,850.00).
+- Highest-revenue month: **February 2025** (₹25,200.00).
 
 ## Recommendations to test on real data
 1. Investigate the leading category and product to understand whether revenue is driven by volume, price, or discounting.
@@ -32,6 +32,6 @@
 5. Segment results by sales channel to identify where conversion and order value can be improved.
 
 ## Limitations
-- The data is simulated and may not reflect actual market behavior.
+- The sample is small and simulated; it cannot support reliable business-wide conclusions.
 - No customer-level identifiers or marketing campaign data are included.
 - No causal conclusions should be drawn from these descriptive summaries.
